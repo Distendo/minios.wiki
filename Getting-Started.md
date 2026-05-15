@@ -67,9 +67,9 @@ qemu-system-i386 -cdrom minios.iso -m 64 -vga std
 
 When minios starts you'll see:
 
-1. **Boot animation** (if enabled in settings) — a pulsing square with the minios name
-2. **GUI desktop** — a blue desktop with checkerboard pattern, taskbar at the bottom, and a terminal window open
-3. **Shell prompt** — `$` in the terminal, ready for commands
+1. **Boot animation** (if enabled in settings) - a pulsing square with the minios name
+2. **GUI desktop** - a blue desktop with checkerboard pattern, taskbar at the bottom, and a terminal window open
+3. **Shell prompt** - `$` in the terminal, ready for commands
 
 Try typing `help` and pressing Enter to see all available commands.
 
