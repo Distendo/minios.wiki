@@ -2,6 +2,9 @@
 
 Welcome to the **minios** wiki — a minimal UNIX-like x86 operating system built from scratch with a graphical window manager, TCP/IP stack, filesystem, language runtimes, and 9 built-in applications.
 
+<h1 align="center">WARNING</h1>
+<p align="center">This project have some bugs. If you find them, tell me! I will (try to) fix them.</p>
+
 ## Quick Links
 
 | Topic | Description |
@@ -46,3 +49,4 @@ qemu-system-i386 -kernel minios.bin -m 64 -vga std -nic user,model=rtl8139
 
 - Source code: [github.com/Distendo/minios](https://github.com/Distendo/minios)
 - Website: [minios.github.io](https://github.com/Distendo/minios.github.io)
+- Discord Server : [discord.gg/nhxkMduN6n](https://discord.gg/nhxkMduN6n)
